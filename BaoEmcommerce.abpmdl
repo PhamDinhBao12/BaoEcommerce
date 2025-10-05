@@ -1,0 +1,108 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.4",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.4",
+      "isInstalled": true,
+      "creationTime": "10/05/2025 07:06:26 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "BaoEmcommerce.Application": {
+      "path": "src/BaoEmcommerce.Application/BaoEmcommerce.Application.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.Application.Tests": {
+      "path": "test/BaoEmcommerce.Application.Tests/BaoEmcommerce.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "BaoEmcommerce.Domain.Shared": {
+      "path": "src/BaoEmcommerce.Domain.Shared/BaoEmcommerce.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.Application.Contracts": {
+      "path": "src/BaoEmcommerce.Application.Contracts/BaoEmcommerce.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.HttpApi": {
+      "path": "src/BaoEmcommerce.HttpApi/BaoEmcommerce.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.HttpApi.Client": {
+      "path": "src/BaoEmcommerce.HttpApi.Client/BaoEmcommerce.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.EntityFrameworkCore.Tests": {
+      "path": "test/BaoEmcommerce.EntityFrameworkCore.Tests/BaoEmcommerce.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "BaoEmcommerce.EntityFrameworkCore": {
+      "path": "src/BaoEmcommerce.EntityFrameworkCore/BaoEmcommerce.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.TestBase": {
+      "path": "test/BaoEmcommerce.TestBase/BaoEmcommerce.TestBase.abppkg",
+      "folder": "test"
+    },
+    "BaoEmcommerce.Domain.Tests": {
+      "path": "test/BaoEmcommerce.Domain.Tests/BaoEmcommerce.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "BaoEmcommerce.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/BaoEmcommerce.HttpApi.Client.ConsoleTestApp/BaoEmcommerce.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "BaoEmcommerce.DbMigrator": {
+      "path": "src/BaoEmcommerce.DbMigrator/BaoEmcommerce.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.HttpApi.Host": {
+      "path": "src/BaoEmcommerce.HttpApi.Host/BaoEmcommerce.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "BaoEmcommerce.Domain": {
+      "path": "src/BaoEmcommerce.Domain/BaoEmcommerce.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
